@@ -1,0 +1,8 @@
+{
+  "name": "FLO Creative Agency - Full Stack AI",
+  "description": "A professional marketing agency platform converted from static HTML to a modern React Full-Stack application featuring an AI-powered service assistant, dynamic project management, and responsive design.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
